@@ -63,13 +63,13 @@ Linux PXE server.
 %setup -q -T -D -a 5
 %setup -q -T -D -a 6
 %setup -q -T -D -a 7
-%patch0 -p1
-%patch1 -p0
-%patch2 -p0
-%patch3 -p0
-%patch4 -p0
-%patch5 -p1 -b .arch_id
-%patch7 -p0
+%patch 0 -p1
+%patch 1 -p0
+%patch 2 -p0
+%patch 3 -p0
+%patch 4 -p0
+%patch 5 -p1 -b .arch_id
+%patch 7 -p0
 
 %build
 %configure2_5x
